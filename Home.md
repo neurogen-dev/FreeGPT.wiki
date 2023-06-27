@@ -1,1 +1,4 @@
-Welcome to the freegpt-webui-ru wiki!
+Установка и запуск на Windows 10/11
+Установка и запуск на Linux
+Установка и запуск на MacOS
+Запуск при помощи docker
