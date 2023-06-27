@@ -22,6 +22,10 @@
 
 **3. Теперь установим все необходимые пакеты:**
 
+`python3 -m pip install -U pip`
+
+`pip3 install -U setuptools`
+
 `pip3 install -r requirements.txt`
 
 4. После установки пакетов, можно запускать сам ChatGPT:
